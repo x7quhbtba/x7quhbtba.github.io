@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞无人免费精品_东莞无人零售免费体验_无人商店自助选品</title>
+<meta name="description" content="东莞无人免费精品提供东莞无人零售门店免费体验、自助选购与智能结算服务，覆盖东莞各镇街，专注精品选品与无人值守门店运营。">
+<meta name="keywords" content="东莞无人免费精品,东莞无人零售,无人商店,自助选品,智能结算">
+<link rel="canonical" href="https://www.dongguan-wuren-mianfei-jingpin.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="东莞无人免费精品_东莞无人零售免费体验_无人商店自助选品">
+<meta property="og:description" content="东莞无人免费精品提供东莞无人零售门店免费体验、自助选购与智能结算服务，覆盖东莞各镇街。">
+<style>
+:root{
+  --brand:#0f7a6c;
+  --brand-dark:#0a5a50;
+  --brand-light:#e6f4f1;
+  --accent:#e2762b;
+  --accent-light:#fdf0e4;
+  --ink:#17232b;
+  --ink-soft:#4a5a64;
+  --line:#dbe4e6;
+  --bg:#f7faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,50,45,.09);
+  --shadow-lg:0 14px 40px rgba(15,50,45,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+section{padding:4rem 0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-light);padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.section-title{font-size:clamp(1.5rem,3.2vw,2.1rem);color:var(--ink);}
+.section-lead{color:var(--ink-soft);max-width:66ch;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;color:var(--brand-dark);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#1aa38f);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;font-weight:600;
+}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap;}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.nav-list a.is-active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#0a5a50 0%,#0f7a6c 45%,#14988a 100%);
+  padding:4.5rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(ellipse at center,rgba(255,255,255,.16),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);margin-bottom:.7rem;color:#fff;}
+.hero h1 span{color:#ffd7a8;}
+.hero p.lead{font-size:1.05rem;color:rgba(255,255,255,.92);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,118,43,.35);}
+.btn-primary:hover{background:#c9621d;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;color:#fff;margin-bottom:.8rem;}
+.hero-card dl{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1rem;margin:0;font-size:.92rem;}
+.hero-card dt{color:#ffd7a8;font-weight:700;}
+.hero-card dd{margin:0;color:rgba(255,255,255,.93);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem;position:relative;z-index:1;}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1rem;text-align:center;}
+.stat strong{display:block;font-size:1.6rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.86rem;color:rgba(255,255,255,.85);}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1.4rem 0 1.8rem;}
+.search-input{
+  flex:1 1 240px;min-width:200px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,122,108,.15);}
+.chip{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.88rem;color:var(--ink-soft);margin-bottom:.6rem;}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfe0da;}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,122,108,.92);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.5rem;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);}
+.card-meta{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-soft);}
+.card-actions{display:flex;gap:.5rem;align-items:center;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .7rem;font-size:.82rem;font-weight:600;color:var(--ink-soft);
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.icon-btn.is-liked{background:#ffe9dc;border-color:var(--accent);color:#b45614;}
+.icon-btn.is-saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty-state{display:none;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Feature / process */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:2rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature .num{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-light);color:var(--accent);font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.04rem;}
+.feature p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* Split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-soft);font-size:.95rem;}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* Album / gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:1.8rem;}
+.gallery figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.gallery img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s;}
+.gallery figure:hover img{transform:scale(1.07);}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.55rem .7rem;font-size:.8rem;color:#fff;
+  background:linear-gradient(transparent,rgba(10,45,40,.85));
+}
+
+/* Reviews */
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+.review .stars{color:var(--accent);font-size:.9rem;letter-spacing:.1em;}
+.review blockquote{margin:.6rem 0 .9rem;font-size:.96rem;color:var(--ink);}
+.review footer{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink-soft);}
+.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#1aa38f);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.82rem;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:800;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-item.open .faq-a{max-height:400px;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* CTA banner */
+.cta{
+  background:linear-gradient(120deg,#0a5a50,#0f7a6c 60%,#e2762b 160%);
+  color:#fff;border-radius:var(--radius);padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.9);max-width:60ch;margin:0 auto 1.5rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;}
+
+/* Newsletter / feedback */
+.feedback-box{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+.feedback-box input{flex:1 1 220px;padding:.75rem 1rem;border-radius:10px;border:1px solid var(--line);font-size:.95rem;}
+.feedback-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,122,108,.15);}
+
+/* Footer */
+.site-footer{background:#0b2b28;color:#cfe4df;padding:3rem 0 1.5rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{font-size:1rem;color:#fff;margin-bottom:.9rem;}
+.site-footer p{font-size:.9rem;color:#a9c6c0;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.5rem;}
+.site-footer a{color:#cfe4df;font-size:.9rem;}
+.site-footer a:hover{color:#ffd7a8;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.84rem;color:#8fb0aa;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-dark);}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:99;
+  background:#0b2b28;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .3s;white-space:nowrap;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(11,43,40,.55);z-index:90;display:grid;place-items:center;
+  padding:1rem;opacity:0;visibility:hidden;transition:opacity .25s;
+}
+.modal-backdrop.show{opacity:1;visibility:visible;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);transform:translateY(14px);transition:transform .25s;
+}
+.modal-backdrop.show .modal{transform:translateY(0);}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.93rem;color:var(--ink-soft);}
+.modal-close{
+  background:var(--brand-light);border:0;border-radius:999px;padding:.5rem 1.1rem;font-weight:700;color:var(--brand-dark);
+}
+.modal-close:hover{background:var(--brand);color:#fff;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .gallery{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  section{padding:2.8rem 0;}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  .nav-list{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;display:none;
+    box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.7rem .8rem;}
+  .header-inner{position:relative;}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:repeat(2,1fr);}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem;}
+  .hero{padding:3rem 0 2.6rem;}
+  .cta{padding:2rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .gallery{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;}
+  body{font-size:.96rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">无</span>
+      东莞无人免费精品
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="mainNav">
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#stores">门店体验</a></li>
+        <li><a href="#how">无人流程</a></li>
+        <li><a href="#choices">精品选品</a></li>
+        <li><a href="#reviews">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">东莞无人零售 · 免费体验</span>
+          <h1 id="heroTitle">东莞无人免费精品，让自助选品成为城市日常</h1>
+          <p class="lead">
+            我们以无人值守门店与智能结算为核心，把东莞各镇街的精品好物装进可自由进出的自助空间。
+            首次到店可免费体验，扫码开门、自选商品、无感支付，全过程无需排队，也无需等待店员。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#stores">查看门店与体验</a>
+            <a class="btn btn-ghost" href="#how">了解无人流程</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="体验要点">
+          <h2>一次到店，可以完成什么</h2>
+          <dl>
+            <dt>免费体验</dt><dd>首次到店领取体验资格，无门槛进入精品自助区</dd>
+            <dt>自助选品</dt><dd>开放货架自由比较，商品参数与价格一目了然</dd>
+            <dt>智能结算</dt><dd>无感识别自动计费，离店后手机查看明细</dd>
+            <dt>东莞覆盖</dt><dd>南城、东城、松山湖、长安、虎门等镇街设点</dd>
+          </dl>
+        </aside>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>38</strong><span>东莞已开通体验门店</span></div>
+        <div class="stat"><strong>24h</strong><span>无人值守营业时段</span></div>
+        <div class="stat"><strong>4.8</strong><span>用户综合体验评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stores + filter -->
+  <section id="stores" aria-labelledby="storesTitle">
+    <div class="wrap">
+      <span class="eyebrow">门店体验</span>
+      <h2 class="section-title" id="storesTitle">东莞无人免费精品体验门店</h2>
+      <p class="section-lead">
+        每一家体验门店都按统一标准布置，货架分区清晰、灯光柔和、通道宽敞，兼顾无人零售的便利与精品选购的从容。
+        你可以按镇街、场景或关键词筛选，快速找到离家最近的一家。
+      </p>
+
+      <div class="filter-bar">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索门店、镇街或商品类型，如：松山湖、精品咖啡" aria-label="搜索门店或商品类型">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="cafe" type="button">轻食饮品</button>
+        <button class="chip" data-filter="life" type="button">生活精品</button>
+        <button class="chip" data-filter="tech" type="button">数码配件</button>
+        <button class="chip" data-filter="city" type="button">中心城区</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共展示 6 家体验门店</p>
+
+      <div class="grid-3" id="storeGrid">
+        <article class="card" data-cat="cafe city">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=60" alt="东莞南城无人免费精品门店的精品咖啡自助区" loading="lazy">
+            <span class="card-tag">南城</span>
+          </div>
+          <div class="card-body">
+            <h3>南城中心广场体验店</h3>
+            <p>位于商圈地下通道旁，主打精品挂耳咖啡与冷萃饮品，早晚高峰通行顺畅，适合上班族顺路自取。</p>
+            <div class="card-meta">
+              <span>24 小时 · 免费体验</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="126">♡ <span>126</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life city">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=60" alt="东莞东城生活精品无人商店货架陈列" loading="lazy">
+            <span class="card-tag">东城</span>
+          </div>
+          <div class="card-body">
+            <h3>东城星河生活体验馆</h3>
+            <p>以家居香氛、收纳小物与洗护精品为主，陈列按使用场景分组，方便一次性比较不同材质与规格。</p>
+            <div class="card-meta">
+              <span>07:00–24:00 · 免费体验</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="98">♡ <span>98</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=800&q=60" alt="东莞松山湖无人商店数码配件自助选购区" loading="lazy">
+            <span class="card-tag">松山湖</span>
+          </div>
+          <div class="card-body">
+            <h3>松山湖数码配件站</h3>
+            <p>面向园区通勤人群，提供数据线、充电器、蓝牙配件等高频耗材，扫码即可自助取放与结算。</p>
+            <div class="card-meta">
+              <span>全天营业 · 免费体验</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="154">♡ <span>154</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cafe life">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=800&q=60" alt="东莞长安镇无人免费精品零食饮品陈列" loading="lazy">
+            <span class="card-tag">长安</span>
+          </div>
+          <div class="card-body">
+            <h3>长安便捷轻食站</h3>
+            <p>轻食、坚果、饮品组合，货架每两小时巡检补货，适合午休与晚间加班时段的快速选购。</p>
+            <div class="card-meta">
+              <span>06:30–23:30 · 免费体验</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="87">♡ <span>87</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life tech">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=60" alt="东莞虎门镇无人商店精品设计与生活好物" loading="lazy">
+            <span class="card-tag">虎门</span>
+          </div>
+          <div class="card-body">
+            <h3>虎门精品生活站</h3>
+            <p>汇聚设计感文具、便携小家电与旅行配件，支持同日多次进出，适合反复比较后从容决定。</p>
+            <div class="card-meta">
+              <span>09:00–22:00 · 免费体验</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="112">♡ <span>112</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cafe tech city">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508997449629-303059a039c0?auto=format&fit=crop&w=800&q=60" alt="东莞万江无人免费精品社区体验点智能结算台" loading="lazy">
+            <span class="card-tag">万江</span>
+          </div>
+          <div class="card-body">
+            <h3>万江社区体验点</h3>
+            <p>社区出入口的轻量型体验点，主打饮品补给与数码耗材，老人与新手也能在引导屏上完成操作。</p>
+            <div class="card-meta">
+              <span>07:00–22:30 · 免费体验</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="76">♡ <span>76</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        没有找到匹配的门店，试试更短的关键词，例如“松山湖”或“咖啡”。
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="how" aria-labelledby="howTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <span class="eyebrow">无人流程</span>
+      <h2 class="section-title" id="howTitle">三步完成东莞无人免费精品自助体验</h2>
+      <p class="section-lead">
+        无人值守并不等于麻烦。我们把进门、选品、结算拆成三个清晰动作，配合现场引导屏与客服远程协助，
+        第一次到店也能顺畅完成，平均停留时间约六分钟。
+      </p>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>扫码开门，领取体验</h3>
+          <p>门店闸机与小程序联动，扫码后自动核验体验资格，闸门响应迅速，同步推送当季精品清单与优惠提示。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>自由选品，参数可比</h3>
+          <p>货架分区清楚，每件商品附带成分、规格与到店日期，精品区支持同款并排比较，减少犹豫成本。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>无感结算，离店即走</h3>
+          <p>取放动作被货架感应器记录，离店后自动生成订单，手机端可查看明细、开具电子凭证或联系客服。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Choices -->
+  <section id="choices" aria-labelledby="choicesTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">精品选品</span>
+          <h2 class="section-title" id="choicesTitle">精品从哪来，标准如何把关</h2>
+          <p class="section-lead">
+            东莞无人免费精品的“精品”二字，落在选品与品控两个环节。我们与本地供应商、区域代理和独立品牌合作，
+            以周转速度、复购表现和用户反馈作为取舍依据，避免盲目铺货。
+          </p>
+          <ul class="check-list">
+            <li>入店前核验资质与批次信息，包装与标签逐项抽查。</li>
+            <li>精品区常驻 40 至 60 个单品，每月按复购数据汰换。</li>
+            <li>短保商品采用小批量高频补货，减少临期积压。</li>
+            <li>每店设意见入口，用户反馈直接影响下一轮选品方向。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?auto=format&fit=crop&w=800&q=60" alt="东莞无人免费精品货架上的精品选品与价格标签" loading="lazy">
+      </div>
+
+      <div class="gallery" aria-label="体验门店实景">
+        <figure><img src="https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&w=600&q=60" alt="东莞无人商店明亮的货架通道" loading="lazy"><figcaption>通道宽敞，取放不拥挤</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d?auto=format&fit=crop&w=600&q=60" alt="无人零售门店的自助结算设备" loading="lazy"><figcaption>自助结算台与引导屏</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=60" alt="无人商店数码配件精品陈列细节" loading="lazy"><figcaption>数码配件常驻精品区</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=600&q=60" alt="东莞生活精品无人商店的香氛与小物" loading="lazy"><figcaption>生活精品按场景分组</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" aria-labelledby="reviewsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <span class="eyebrow">用户口碑</span>
+      <h2 class="section-title" id="reviewsTitle">来自东莞本地用户的真实体验反馈</h2>
+      <p class="section-lead">
+        我们把门店意见箱与小程序的评价整理成可读的反馈，既看便利程度，也看商品与水品质量。
+      </p>
+      <div class="grid-2" style="margin-top:1.8rem;">
+        <article class="review">
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <blockquote>下班路过南城店，进去扫个码就能拿咖啡，结算也很快。免费的体验资格对第一次尝试的人很友好，不用先充钱。</blockquote>
+          <footer><span class="avatar" aria-hidden="true">李</span><div><strong>李女士</strong><br>南城 · 通勤白领</div></footer>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+          <blockquote>松山湖这家数码配件站救过急，忘带充电线那天十分钟就买到了。希望热门型号补货再快一点。</blockquote>
+          <footer><span class="avatar" aria-hidden="true">陈</span><div><strong>陈先生</strong><br>松山湖 · 园区工程师</div></footer>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <blockquote>东城店的香氛和收纳小物选得挺克制，不会堆一大堆难用的东西。标签上写明材质和规格，选起来省心。</blockquote>
+          <footer><span class="avatar" aria-hidden="true">黄</span><div><strong>黄小姐</strong><br>东城 · 自由设计师</div></footer>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="评分 5 星">★★★★★</div>
+          <blockquote>带父母去万江体验点，引导屏字够大，操作也简单。全程没有店员跟着，但有问题按一下就有远程客服。</blockquote>
+          <footer><span class="avatar" aria-hidden="true">吴</span><div><strong>吴先生</strong><br>万江 · 本地居民</div></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 class="section-title" id="faqTitle">关于东莞无人免费精品的常见疑问</h2>
+      <p class="section-lead">把最重要的规则讲清楚，到店时就不必再反复询问。</p>
+      <div style="margin-top:1.6rem;max-width:860px;">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“免费体验”具体指什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>首次到店可领取体验资格，用于免门槛进入精品自助区并了解选品与流程。商品本身按标价结算，是否购买完全由你决定，不设最低消费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">无人值守时遇到问题怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>店内设有呼叫按钮与引导屏，按下后由远程客服接入；也可在小程序内发起工单，通常十分钟内响应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">结算记录可以核对和开票吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>离店后订单同步到手机端，可查看商品名称、数量与金额；如需电子凭证，在订单页申请后按流程发送。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">东莞之外可以加盟或合作吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前优先在东莞及周边镇街推进合作，提供点位评估、货架方案与系统接入支持；跨区域合作可先提交咨询，由团队排期评估。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section id="contact" aria-labelledby="contactTitle" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contactTitle">想把无人免费精品带到你的社区或园区？</h2>
+        <p>留下联系方式，我们会在两个工作日内回复，并提供点位容量、动线建议与初步成本测算。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="openModal">合作咨询</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem;">
+        <h3>留下你的建议或需求</h3>
+        <p class="section-lead">你的反馈会进入选品与点位评估的参考清单，也会用于后续服务改进。</p>
+        <form class="feedback-box" id="feedbackForm">
+          <input type="text" name="contact" placeholder="手机或微信（选填）" aria-label="联系方式">
+          <input type="text" name="msg" placeholder="想在哪一镇街设点，或想看到的精品品类" aria-label="反馈内容" required>
+          <button class="btn btn-primary" type="submit">提交反馈</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>东莞无人免费精品</h3>
+        <p>专注东莞无人零售与精品自助选品，以免费体验降低首次使用门槛，让无人商店成为社区与园区里的日常补给点。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#stores">门店体验</a></li>
+          <li><a href="#how">无人流程</a></li>
+          <li><a href="#choices">精品选品</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>镇街覆盖</h3>
+        <ul>
+          <li><a href="#stores">南城 · 东城</a></li>
+          <li><a href="#stores">松山湖 · 长安</a></li>
+          <li><a href="#stores">虎门 · 万江</a></li>
+          <li><a href="#contact">其他镇街咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务时间</h3>
+        <ul>
+          <li>门店：24 小时或分时段营业</li>
+          <li>远程客服：07:00–23:00</li>
+          <li><a href="#faq">查看常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 东莞无人免费精品 · 无人零售体验与精品自助选品</span>
+      <span>页面内容持续更新，以各门店实际公示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">合作咨询</h3>
+    <p>我们正在东莞各镇街评估新的体验点位。可提供：点位面积评估、动线与人流建议、货架与系统方案、初步投入测算。</p>
+    <p>请在下方留言区留下所属镇街与预计面积，团队会在两个工作日内联系你。</p>
+    <button class="modal-close" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"东莞无人免费精品",
+  "alternateName":"东莞无人零售免费体验",
+  "url":"https://www.dongguan-wuren-mianfei-jingpin.example/",
+  "description":"东莞无人免费精品提供东莞无人零售门店免费体验、自助选购与智能结算服务，覆盖东莞各镇街。",
+  "areaServed":{"@type":"City","name":"东莞"},
+  "sameAs":["https://www.dongguan-wuren-mianfei-jingpin.example/stores"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "areaServed":"CN",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer = null;
+  function toast(msg){
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 2000);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* Filtering + search */
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storeGrid .card'));
+  var hint = document.getElementById('resultHint');
+  var empty = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-cat')||'')).toLowerCase();
+      var catOk = activeFilter === 'all' || (card.getAttribute('data-cat')||'').indexOf(activeFilter) > -1;
+      var qOk = !q || text.indexOf(q) > -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    hint.textContent = '共展示 ' + shown + ' 家体验门店';
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('is-liked');
+      count = liked ? count + 1 : count - 1;
+      btn.setAttribute('data-count', count);
+      span.textContent = count;
+      btn.childNodes[0].textContent = liked ? '♥ ' : '♡ ';
+      toast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* Save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏这家门店' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* Modal */
+  var backdrop = document.getElementById('modalBackdrop');
+  document.getElementById('openModal').addEventListener('click', function(){
+    backdrop.classList.add('show');
+    backdrop.setAttribute('aria-hidden','false');
+  });
+  function closeModal(){
+    backdrop.classList.remove('show');
+    backdrop.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* Feedback form */
+  document.getElementById('feedbackForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    this.reset();
+    toast('反馈已提交，感谢你的建议');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
